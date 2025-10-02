@@ -14,7 +14,7 @@ Minha trajetória anterior na área jurídica me proporcionou uma base sólida e
 - 🚀 Buscando minha primeira oportunidade como Desenvolvedor Júnior.
 - 💡 Apaixonado por tecnologia e por transformar ideias em realidade através do código.
 - 🌱 Sempre aprendendo e aprimorando minhas habilidades.
-- 📫 Como me encontrar: [Email](mailto:menacho1996@gmail.com) | [LinkedIn](https://www.linkedin.com/in/gustavomenacho/) | [Telefone](tel:+5531996425909)
+- 📫 Como me encontrar: [Email](mailto:menacho1996@gmail.com) | [LinkedIn](https://www.linkedin.com/in/gustavomenacho/)
 
 ---
 
